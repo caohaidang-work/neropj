@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "SpotifyApp",
+    "slug": "spotify-app",
+    "scheme": "myapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-asset"
+    ]
+  }
+}
